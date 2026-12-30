@@ -1,6 +1,11 @@
 """CiscoIPPhoneSerialGrabber - Tkinter front end for grabber_engine.
 
-Copyright (c) 2026 Nithin Eluvathingal. MIT License - see LICENSE.
+Copyright (C) 2026 Nithin Eluvathingal
+SPDX-License-Identifier: GPL-3.0-only
+
+This program is free software: you can redistribute it and/or modify it under the terms of the GNU General
+Public License, version 3, as published by the Free Software Foundation. It is distributed WITHOUT ANY WARRANTY;
+without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See LICENSE for details.
 """
 
 import json
@@ -16,7 +21,7 @@ APP_NAME = "CiscoIPPhoneSerialGrabber"
 APP_TITLE = "Cisco IP Phone Serial Grabber"
 APP_TAGLINE = "Serial numbers, MACs and models from Cisco IP phones on the network"
 AUTHOR = "Nithin Eluvathingal"
-CREDIT = f"© 2026 {AUTHOR} · MIT License"
+CREDIT = f"© 2026 {AUTHOR} · GPL-3.0 License"
 _APPDATA = os.environ.get("APPDATA", os.path.expanduser("~"))
 SETTINGS_DIR = os.path.join(_APPDATA, APP_NAME)
 SETTINGS_FILE = os.path.join(SETTINGS_DIR, "settings.json")

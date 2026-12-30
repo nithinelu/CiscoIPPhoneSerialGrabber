@@ -1,6 +1,6 @@
 # Cisco IP Phone Serial Grabber
 
-*by Nithin Eluvathingal — MIT Licensed*
+*by Nithin Eluvathingal — GPL-3.0 Licensed*
 
 Cisco IP Phone Serial Grabber reads the **serial number, MAC address, model, device name, directory number and
 firmware** from every Cisco IP phone it can reach on your network, then exports the list to Excel or CSV. Use it for
@@ -148,4 +148,8 @@ py grabber_engine.py --cucm 10.10.1.10 --user axluser -o phones.xlsx
 
 ## Licence
 
-MIT — see [LICENSE](LICENSE).
+Copyright (C) 2026 Nithin Eluvathingal.
+
+Licensed under the **GNU General Public License v3.0** (GPL-3.0-only); see [LICENSE](LICENSE).
+You may use, change and share this tool. If you distribute it or a modified version, you must do so under the same
+licence and make the source code available. It comes with no warranty.

@@ -12,7 +12,12 @@ How it works
 CLI:  py grabber_engine.py 10.10.20.0/24 10.10.21.5-80 -o phones.xlsx
       py grabber_engine.py --cucm 10.10.1.10 --user axluser -o phones.xlsx
 
-Copyright (c) 2026 Nithin Eluvathingal. MIT License - see LICENSE.
+Copyright (C) 2026 Nithin Eluvathingal
+SPDX-License-Identifier: GPL-3.0-only
+
+This program is free software: you can redistribute it and/or modify it under the terms of the GNU General
+Public License, version 3, as published by the Free Software Foundation. It is distributed WITHOUT ANY WARRANTY;
+without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See LICENSE for details.
 """
 
 import argparse
